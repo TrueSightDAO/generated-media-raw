@@ -1,0 +1,138 @@
+{
+  "schema": "reel.cut.v1",
+  "cut_id": "chocolate-export-day-v1",
+  "variant": "agroverse",
+  "version": 1,
+  "scope": "Black King facility packing day 2026-09-30, shipment AWB 047-3175 3223",
+  "title": "Chocolate Bar, Part 2: Export Day",
+  "duration_seconds": 25.0,
+  "gates": {
+    "frame0_human": "PASS (match 0.95, brand-free)",
+    "brand_reveal_at_pct": 79.0,
+    "brand_reveal_seconds": [19.75, 22.4],
+    "endcard_brand_count": 1,
+    "unicode_escapes": 0,
+    "caption_overrun": "PASS"
+  },
+  "beats": [
+    {
+      "beat": 1,
+      "label": "packing_day",
+      "source_path": "facility-black-king-warehouse/IMG_1118.MOV",
+      "in_point": 0.0,
+      "duration": 3.2,
+      "caption": "Packing day",
+      "caption_kind": "authored_broll",
+      "qc_note": "woman carries stacked boxes in hallway | face visible | brand-free (frame 0)",
+      "crop": "per-beat crop to 1080x1920 fill"
+    },
+    {
+      "beat": 2,
+      "label": "out_the_door",
+      "source_path": "facility-black-king-warehouse/IMG_1128.MOV",
+      "in_point": 45.0,
+      "duration": 3.2,
+      "caption": "Out the door",
+      "caption_kind": "authored_broll",
+      "qc_note": "box carried down tiled steps through doorway",
+      "crop": "per-beat crop to 1080x1920 fill"
+    },
+    {
+      "beat": 3,
+      "label": "down_to_the_street",
+      "source_path": "facility-black-king-warehouse/IMG_1130.MOV",
+      "in_point": 5.0,
+      "duration": 3.2,
+      "caption": "Down to the street",
+      "caption_kind": "authored_broll",
+      "qc_note": "hand truck of boxes across paved street",
+      "crop": "per-beat crop to 1080x1920 fill"
+    },
+    {
+      "beat": 4,
+      "label": "sealed_and_strapped",
+      "source_path": "facility-black-king-warehouse/IMG_1136.MOV",
+      "in_point": 20.0,
+      "duration": 3.2,
+      "caption": "Sealed and strapped",
+      "caption_kind": "authored_broll",
+      "qc_note": "taping boxes on pallet inside van",
+      "crop": "per-beat crop to 1080x1920 fill"
+    },
+    {
+      "beat": 5,
+      "label": "onto_the_pallet",
+      "source_path": "facility-black-king-warehouse/IMG_1134.MOV",
+      "in_point": 20.0,
+      "duration": 3.2,
+      "caption": "Onto the pallet",
+      "caption_kind": "authored_broll",
+      "qc_note": "tape roll beside boxes on black pallet",
+      "crop": "per-beat crop to 1080x1920 fill"
+    },
+    {
+      "beat": 6,
+      "label": "good_to_go",
+      "source_path": "facility-black-king-warehouse/IMG_1139.MOV",
+      "in_point": 160.0,
+      "duration": 3.2,
+      "caption": "Good to go",
+      "caption_kind": "authored_broll",
+      "qc_note": "thumbs-up inside loaded van - payoff",
+      "crop": "per-beat crop to 1080x1920 fill"
+    },
+    {
+      "beat": 7,
+      "label": "ilheus_to_san_francisco",
+      "source_path": "facility-black-king-warehouse/IMG_1141.MOV",
+      "in_point": 5.0,
+      "duration": 3.2,
+      "caption": "Ilhéus to San Francisco",
+      "caption_kind": "authored_broll",
+      "qc_note": "two men shaking hands by open van - handoff",
+      "crop": "per-beat crop to 1080x1920 fill"
+    },
+    {
+      "beat": 8,
+      "label": "end_card",
+      "source_path": null,
+      "in_point": 0.0,
+      "duration": 2.6,
+      "caption": "AGROVERSE / 349 kg · 2 pallets · 27 boxes / Ilhéus, Bahia → San Francisco / Landed Oct 14",
+      "caption_kind": "end_card",
+      "qc_note": "single AGROVERSE confirmed by OCR"
+    }
+  ],
+  "provenance": {
+    "master_sha256": "622bb79372def089c214360c49a94a68d20937b5d6cbcae5153eff00dfacc20c",
+    "master_bytes": 3393405,
+    "resolution": "1080x1920",
+    "fps": 30,
+    "master_local_path": "/tmp/exportday/chocolate-export-day-v1-master.mp4",
+    "source_bucket": "s3://media.agroverse.shop/raw/facility-black-king-warehouse"
+  },
+  "corrections_to_spec": [
+    "origin is Ilheus-BA, not Salvador (place_name=Ilheus on all 19 clips; snapshot ilheus-ba-to-san-francisco-ca94117)",
+    "original beat 3 (weigh-in/scale at IMG_1128) does not exist: 20/20 frames MISMATCH across the 6 longest clips, no legible digits in OCR",
+    "no export/air-cargo leg is filmed - single white van street-level; the journey is stated on the end card only, not shown",
+    "IMG_1122 reassigned (pallet handled on sidewalk, not sorting boxes); IMG_1135 is taping inside a van, not pallet strapping"
+  ],
+  "verified_facts": {
+    "awb": "047-3175 3223",
+    "weight_kg": 349,
+    "pallets": 2,
+    "boxes": 27,
+    "route": "Ilhéus-BA -> San Francisco",
+    "landed": "2026-10-14",
+    "packing_day": "2026-09-30"
+  },
+  "open_items": [
+    "no named person identified in these clips - manifest descriptions are empty; naming anyone would add a real story spine",
+    "baked-in third-party text appears in wider frames: 'Espaço Cuidar 73 99183-0553' (Brazilian clinic + phone), 'huatai 固吉华泰' on pallets, '1/8 OSCAR VAL' - crop-to-fill removes most, but a release decision is needed before wider use",
+    "beat 6 QC notes cropping of one person's face; consider a wider crop or alternate in-point in IMG_1139"
+  ],
+  "reuse_guard": {
+    "status": "clean",
+    "note": "all 7 sources untouched by prior reels; zero overlap with chocolate-process-agroverse-v5 reserved_sources"
+  }
+}
