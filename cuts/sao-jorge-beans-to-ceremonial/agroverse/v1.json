@@ -1,0 +1,108 @@
+{
+  "schema": "reel-factory/cut/v1",
+  "cut_id": "sao-jorge-beans-to-ceremonial",
+  "variant": "agroverse",
+  "version": 1,
+  "scope": "field",
+  "title": "Fazenda Sao Jorge: Beans to Ceremonial Cacao",
+  "notes": "RECONSTRUCTED 2026-12-13 by Sophia from the archived render's own provenance block in farm_media_manifests/generated/sao-jorge-beans-to-ceremonial-agroverse-v1.json (PR #17, 9deb33e3). The original build did not persist a cut file, so this EDL was derived from the manifest's provenance.source_clips (clip + in_point + duration) and checked against the rendered master's beat_count=12. Beat labels are descriptive names assigned here for readability -- they are NOT recovered authorial intent. Captions are deliberately left empty: the real captions are ASR-derived (faster-whisper, pt->en) and are recorded in the manifest's captions block along with known_asr_errors; do not treat empty caption fields here as 'no narration'. Source footage: 2023-09-21 processing walkthrough + 2023-06-06 roasting/tasting at Fazenda Sao Jorge, Itajuipe, Bahia.",
+  "duration_seconds": 69.5,
+  "segments": [
+    {
+      "beat": 1,
+      "label": "opening",
+      "archive_path": "fazenda-sao-jorge-bahia/IMG_8521.MOV",
+      "in_point": 0.43,
+      "duration": 9.0,
+      "caption": ""
+    },
+    {
+      "beat": 2,
+      "label": "dried_beans",
+      "archive_path": "fazenda-sao-jorge-bahia/IMG_8531.MOV",
+      "in_point": 0.18,
+      "duration": 7.0,
+      "caption": ""
+    },
+    {
+      "beat": 3,
+      "label": "drying",
+      "archive_path": "fazenda-sao-jorge-bahia/IMG_8535.MOV",
+      "in_point": 0.0,
+      "duration": 5.0,
+      "caption": ""
+    },
+    {
+      "beat": 4,
+      "label": "temper_and_mold",
+      "archive_path": "fazenda-sao-jorge-bahia/IMG_1646.MOV",
+      "in_point": 20.5,
+      "duration": 6.0,
+      "caption": ""
+    },
+    {
+      "beat": 5,
+      "label": "beans_into_roaster",
+      "archive_path": "fazenda-sao-jorge-bahia/IMG_8545.MOV",
+      "in_point": 0.08,
+      "duration": 7.0,
+      "caption": ""
+    },
+    {
+      "beat": 6,
+      "label": "winnow",
+      "archive_path": "fazenda-sao-jorge-bahia/IMG_8547.MOV",
+      "in_point": 0.88,
+      "duration": 8.0,
+      "caption": ""
+    },
+    {
+      "beat": 7,
+      "label": "roaster",
+      "archive_path": "fazenda-sao-jorge-bahia/IMG_8543.MOV",
+      "in_point": 0.0,
+      "duration": 7.0,
+      "caption": ""
+    },
+    {
+      "beat": 8,
+      "label": "liquor_paste",
+      "archive_path": "fazenda-sao-jorge-bahia/IMG_8524.MOV",
+      "in_point": 0.3,
+      "duration": 4.5,
+      "caption": ""
+    },
+    {
+      "beat": 9,
+      "label": "ceremonial_bar",
+      "archive_path": "fazenda-sao-jorge-bahia/IMG_8559.MOV",
+      "in_point": 0.0,
+      "duration": 4.0,
+      "caption": ""
+    },
+    {
+      "beat": 10,
+      "label": "tasting",
+      "archive_path": "fazenda-sao-jorge-bahia/IMG_8557.MOV",
+      "in_point": 3.5,
+      "duration": 3.0,
+      "caption": ""
+    },
+    {
+      "beat": 11,
+      "label": "mold_second_pass",
+      "archive_path": "fazenda-sao-jorge-bahia/IMG_1646.MOV",
+      "in_point": 29.5,
+      "duration": 4.0,
+      "caption": ""
+    },
+    {
+      "beat": 12,
+      "label": "refine",
+      "archive_path": "fazenda-sao-jorge-bahia/IMG_1659.MOV",
+      "in_point": 53.5,
+      "duration": 5.0,
+      "caption": ""
+    }
+  ]
+}
