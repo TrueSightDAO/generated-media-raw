@@ -18,136 +18,124 @@
   },
   "frame_capture": {
     "path": "frame_captures/sao-jorge-beans-to-ceremonial-agroverse-v1-frame0.jpg",
-    "sha256": "39f6d7e1fa47ebdf9a567714c8803d4854943eac20e85a0f95d6a6155aab584e",
+    "sha256": "610ef868a90f28af84bad1727779f1943e98766d9b39c861eca8bb6c4a3c9519",
     "repo": "TrueSightDAO/generated-media-raw",
     "url": "https://github.com/TrueSightDAO/generated-media-raw/blob/main/frame_captures/sao-jorge-beans-to-ceremonial-agroverse-v1-frame0.jpg"
   },
   "lineage": [
     {
       "beat": 1,
-      "label": "b01",
-      "source_path": "/farm-media/fazenda-sao-jorge-bahia/IMG_8521.MOV",
-      "source_sha256": null,
+      "label": "opening",
+      "source_path": "fazenda-sao-jorge-bahia/IMG_8521.MOV",
+      "source_sha256": "ed9c4cbb30a4c18c72de09efb38cb8676ced1ce1a1331359ac680dac85a108e8",
       "in_point": 0.43,
       "out_point": 9.43,
-      "confidence": "unhashed",
-      "entity_id": "fazenda-sao-jorge-bahia"
+      "confidence": "verified"
     },
     {
       "beat": 2,
-      "label": "b02",
-      "source_path": "/farm-media/fazenda-sao-jorge-bahia/IMG_8531.MOV",
-      "source_sha256": null,
+      "label": "dried_beans",
+      "source_path": "fazenda-sao-jorge-bahia/IMG_8531.MOV",
+      "source_sha256": "1ffd48242d733045678439f8836bb5912c9bc0adced45b83a5600ef5a01046e8",
       "in_point": 0.18,
       "out_point": 7.18,
-      "confidence": "unhashed",
-      "entity_id": "fazenda-sao-jorge-bahia"
+      "confidence": "verified"
     },
     {
       "beat": 3,
-      "label": "b03",
-      "source_path": "/farm-media/fazenda-sao-jorge-bahia/IMG_8535.MOV",
-      "source_sha256": null,
+      "label": "drying",
+      "source_path": "fazenda-sao-jorge-bahia/IMG_8535.MOV",
+      "source_sha256": "4ef1445e1f1b62ce911485cb27405f954bbd47c7af86f9a9d6670b876a612af7",
       "in_point": 0.0,
       "out_point": 5.0,
-      "confidence": "unhashed",
-      "entity_id": "fazenda-sao-jorge-bahia"
+      "confidence": "verified"
     },
     {
       "beat": 4,
-      "label": "b04",
-      "source_path": "/farm-media/fazenda-sao-jorge-bahia/IMG_1646.MOV",
-      "source_sha256": null,
+      "label": "temper_and_mold",
+      "source_path": "fazenda-sao-jorge-bahia/IMG_1646.MOV",
+      "source_sha256": "dbaa2df095fed94faef9c367ba1262a3cf643d90a7dfa9fe988821ef024b8dae",
       "in_point": 20.5,
       "out_point": 26.5,
-      "confidence": "unhashed",
-      "entity_id": "fazenda-sao-jorge-bahia"
+      "confidence": "verified"
     },
     {
       "beat": 5,
-      "label": "b05",
-      "source_path": "/farm-media/fazenda-sao-jorge-bahia/IMG_8545.MOV",
-      "source_sha256": null,
+      "label": "beans_into_roaster",
+      "source_path": "fazenda-sao-jorge-bahia/IMG_8545.MOV",
+      "source_sha256": "255133b502b92bf39632c7cc9075e71658117eb89582f77ab98cde52d34ff946",
       "in_point": 0.08,
       "out_point": 7.08,
-      "confidence": "unhashed",
-      "entity_id": "fazenda-sao-jorge-bahia"
+      "confidence": "verified"
     },
     {
       "beat": 6,
-      "label": "b06",
-      "source_path": "/farm-media/fazenda-sao-jorge-bahia/IMG_8547.MOV",
-      "source_sha256": null,
+      "label": "winnow",
+      "source_path": "fazenda-sao-jorge-bahia/IMG_8547.MOV",
+      "source_sha256": "233f390c72ceb51105312a28d98a12a27276d453ff723baa73633346865ecd6b",
       "in_point": 0.88,
       "out_point": 8.88,
-      "confidence": "unhashed",
-      "entity_id": "fazenda-sao-jorge-bahia"
+      "confidence": "verified"
     },
     {
       "beat": 7,
-      "label": "b07",
-      "source_path": "/farm-media/fazenda-sao-jorge-bahia/IMG_8543.MOV",
-      "source_sha256": null,
+      "label": "roaster",
+      "source_path": "fazenda-sao-jorge-bahia/IMG_8543.MOV",
+      "source_sha256": "e05dca2afc0ba1b6eb3fc89671565e3fd87b48b84051962676c7499c84b1d07c",
       "in_point": 0.0,
       "out_point": 7.0,
-      "confidence": "unhashed",
-      "entity_id": "fazenda-sao-jorge-bahia"
+      "confidence": "verified"
     },
     {
       "beat": 8,
-      "label": "b08",
-      "source_path": "/farm-media/fazenda-sao-jorge-bahia/IMG_8524.MOV",
-      "source_sha256": null,
+      "label": "liquor_paste",
+      "source_path": "fazenda-sao-jorge-bahia/IMG_8524.MOV",
+      "source_sha256": "60a074e2aec52e977682cfb9337ab3f881065f08754ccb178d126bbb4af94be7",
       "in_point": 0.3,
       "out_point": 4.8,
-      "confidence": "unhashed",
-      "entity_id": "fazenda-sao-jorge-bahia"
+      "confidence": "verified"
     },
     {
       "beat": 9,
-      "label": "b09",
-      "source_path": "/farm-media/fazenda-sao-jorge-bahia/IMG_8559.MOV",
-      "source_sha256": null,
+      "label": "ceremonial_bar",
+      "source_path": "fazenda-sao-jorge-bahia/IMG_8559.MOV",
+      "source_sha256": "27df4bc023e586368e6f13c127cfca527cb7bcf360d3e340c15ca5bfaf9f65ee",
       "in_point": 0.0,
       "out_point": 4.0,
-      "confidence": "unhashed",
-      "entity_id": "fazenda-sao-jorge-bahia"
+      "confidence": "verified"
     },
     {
       "beat": 10,
-      "label": "b10",
-      "source_path": "/farm-media/fazenda-sao-jorge-bahia/IMG_8557.MOV",
-      "source_sha256": null,
+      "label": "tasting",
+      "source_path": "fazenda-sao-jorge-bahia/IMG_8557.MOV",
+      "source_sha256": "6a759dbb15d62b3f632f7dfdc5de5ca6b2d7beb9332203dcbedad2d462b168ab",
       "in_point": 3.5,
       "out_point": 6.5,
-      "confidence": "unhashed",
-      "entity_id": "fazenda-sao-jorge-bahia"
+      "confidence": "verified"
     },
     {
       "beat": 11,
-      "label": "b11",
-      "source_path": "/farm-media/fazenda-sao-jorge-bahia/IMG_1646.MOV",
-      "source_sha256": null,
+      "label": "mold_second_pass",
+      "source_path": "fazenda-sao-jorge-bahia/IMG_1646.MOV",
+      "source_sha256": "dbaa2df095fed94faef9c367ba1262a3cf643d90a7dfa9fe988821ef024b8dae",
       "in_point": 29.5,
       "out_point": 33.5,
-      "confidence": "unhashed",
-      "entity_id": "fazenda-sao-jorge-bahia"
+      "confidence": "verified"
     },
     {
       "beat": 12,
-      "label": "b12",
-      "source_path": "/farm-media/fazenda-sao-jorge-bahia/IMG_1659.MOV",
-      "source_sha256": null,
+      "label": "refine",
+      "source_path": "fazenda-sao-jorge-bahia/IMG_1659.MOV",
+      "source_sha256": "dc07ec0515a58fceb6dacf55d0d1a7d3a12713d3adc020d5e8e0cbf8f4048ffa",
       "in_point": 53.5,
       "out_point": 58.5,
-      "confidence": "unhashed",
-      "entity_id": "fazenda-sao-jorge-bahia"
+      "confidence": "verified"
     }
   ],
   "qc": {
-    "beats_verified": 0,
+    "beats_verified": 12,
     "beats_total": 12,
-    "source_hash_coverage": "0/12"
+    "source_hash_coverage": "12/12"
   },
   "notes": ""
 }
