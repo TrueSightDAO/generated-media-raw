@@ -1,0 +1,141 @@
+{
+  "entity_type": "generated",
+  "generated_id": "boondockers-bash-2026-vibe-agroverse-v1",
+  "title": "Boondockers Bash 2026 - the vibe",
+  "version": "agroverse",
+  "variant": "agroverse",
+  "date": "2026-12-14",
+  "rung": "master",
+  "is_raw_footage": false,
+  "artifact": {
+    "filename": "boondockers-bash-2026-vibe-agroverse-v1-master.mp4",
+    "sha256": "595f6fee05c3191d0ccaeba4e5c96cd248e02a2b74dcf2a45066081c6c5fdd28",
+    "duration_seconds": 46.022,
+    "frames": 1380,
+    "resolution": "1080x1920",
+    "codec": "h264/aac",
+    "release_url": "https://github.com/TrueSightDAO/generated-media-raw/releases/download/boondockers-bash-2026-vibe-agroverse-v1-20261214/boondockers-bash-2026-vibe-agroverse-v1-master.mp4"
+  },
+  "frame_capture": {
+    "path": "frame_captures/boondockers-bash-2026-vibe-agroverse-v1-frame0.jpg",
+    "sha256": "3ca64c785508766da059b57714206fc0333ff17f26d319f2f4edf0b337a02dbb",
+    "repo": "TrueSightDAO/generated-media-raw",
+    "url": "https://github.com/TrueSightDAO/generated-media-raw/blob/main/frame_captures/boondockers-bash-2026-vibe-agroverse-v1-frame0.jpg"
+  },
+  "lineage": [
+    {
+      "beat": 1,
+      "label": "hook_night",
+      "source_path": "boondockers_bash_2026_opening_night/IMG_4630.MOV",
+      "source_sha256": "c56889385505ef8a44a332170d81afbfcfccad1e20953132a6600ecb3af08163",
+      "in_point": 8.0,
+      "out_point": 11.5,
+      "confidence": "verified"
+    },
+    {
+      "beat": 2,
+      "label": "big_sky",
+      "source_path": "boondockers_bash_2026_opening_night/IMG_4621.MOV",
+      "source_sha256": "2f810a42d1687387f99e0c595221a93474524e2e9a43865a4359dcf06c255c83",
+      "in_point": 2.0,
+      "out_point": 5.0,
+      "confidence": "verified"
+    },
+    {
+      "beat": 3,
+      "label": "craft_face",
+      "source_path": "boondocker_2026_cacao_preparation_chat/IMG_4680.MOV",
+      "source_sha256": "29ca7b395bd9feb03b46306db7399f1c237e3e775fa50c5514999d5575286cce",
+      "in_point": 44.0,
+      "out_point": 47.0,
+      "confidence": "verified"
+    },
+    {
+      "beat": 4,
+      "label": "the_pouch",
+      "source_path": "boondockers_bash_2026_winter_sao_jorge_beans_to_drink/IMG_4852.MOV",
+      "source_sha256": "105c311dcc9c84f35bb66b295a4cece7a08a293942f6f958542b796a96b6b151",
+      "in_point": 3.0,
+      "out_point": 7.0,
+      "confidence": "verified"
+    },
+    {
+      "beat": 5,
+      "label": "camp_stove",
+      "source_path": "boondockers_bash_2026_winter_sao_jorge_beans_to_drink/IMG_4838.MOV",
+      "source_sha256": "6532e96449a1def5985612e93c9a9efdaff2e41d7973a32b013b7638d241ee7f",
+      "in_point": 20.0,
+      "out_point": 23.0,
+      "confidence": "verified"
+    },
+    {
+      "beat": 6,
+      "label": "singing_bowls",
+      "source_path": "boondockers_bash_healing_sessions/IMG_4697.MOV",
+      "source_sha256": "6beae637319eaf2c3c7039461bcc51d8eeeebf8e0dfbe62726b4ef4ce00bed70",
+      "in_point": 8.0,
+      "out_point": 13.0,
+      "confidence": "verified"
+    },
+    {
+      "beat": 7,
+      "label": "the_market",
+      "source_path": "costume_night_boondockers_2026/IMG_4879.MOV",
+      "source_sha256": "e959256aba44a18ef892327b1a573f695a468c189c3f7469e59611d3a73cfe80",
+      "in_point": 3.0,
+      "out_point": 7.0,
+      "confidence": "verified"
+    },
+    {
+      "beat": 8,
+      "label": "costume_night",
+      "source_path": "boondockers_bash_2026_opening_night/IMG_4620.MOV",
+      "source_sha256": "1397ca6ab3e1b6a7c9510c7819cf43ba06d5dd104247c682837c15b08665e204",
+      "in_point": 2.0,
+      "out_point": 5.5,
+      "confidence": "verified"
+    },
+    {
+      "beat": 9,
+      "label": "the_crowd",
+      "source_path": "boondockers_bash_2026_opening_night/IMG_4621.MOV",
+      "source_sha256": "2f810a42d1687387f99e0c595221a93474524e2e9a43865a4359dcf06c255c83",
+      "in_point": 12.0,
+      "out_point": 16.0,
+      "confidence": "verified"
+    },
+    {
+      "beat": 10,
+      "label": "guitar_face",
+      "source_path": "boondockers_bash_2026_opening_night/IMG_4649.MOV",
+      "source_sha256": "9b6bf39e815c85c22fd749604fb9579234fbd7d7eec08f6ed44a77238a00257e",
+      "in_point": 17.0,
+      "out_point": 21.5,
+      "confidence": "verified"
+    },
+    {
+      "beat": 11,
+      "label": "band",
+      "source_path": "boondockers_bash_2026_opening_night/IMG_4630.MOV",
+      "source_sha256": "c56889385505ef8a44a332170d81afbfcfccad1e20953132a6600ecb3af08163",
+      "in_point": 18.0,
+      "out_point": 21.5,
+      "confidence": "verified"
+    },
+    {
+      "beat": 12,
+      "label": "close_sun",
+      "source_path": "boondockers_bash_healing_sessions/IMG_4696.MOV",
+      "source_sha256": "8b91220fc4d752a0ae907ebf875cab3c5f06e019baed4b9831776a0254c86894",
+      "in_point": 20.0,
+      "out_point": 25.0,
+      "confidence": "verified"
+    }
+  ],
+  "qc": {
+    "beats_verified": 12,
+    "beats_total": 12,
+    "source_hash_coverage": "12/12"
+  },
+  "notes": "Published to Instagram 2026-12-14: https://www.instagram.com/reel/Dg8N9CnBP79/ Caption credits: ButterflyElissa Jean (organizer), Bridget Finnegan (sound bath), Ranette Sorenson (fire master). S3: s3://media.agroverse.shop/generated/boondockers-bash-2026-vibe-agroverse-v1-{master.mp4,share.mp4,poster.jpg}. Schedule: Instagram Content Schedule row 250 (primary_key 64fbe940); Published Content Index row 14. Diegetic audio only - no music bed (v2 pending). KNOWN DEFECT shipped as-published: beat-1 title lockup drawn at fontsize=64 measures 1228px on a 1080px frame, clipped both edges; root cause + fix in truesight_autopilot PR #807."
+}
