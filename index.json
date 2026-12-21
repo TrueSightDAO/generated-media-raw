@@ -99,6 +99,30 @@
    "clearance_required": false,
    "music": "none - natural/diegetic audio only, no voiceover",
    "notes": "Governor-published 2026-12-21 to Instagram (garyjob) and cross-posted to TikTok (@thecacaofanatic, created 2026-12-21 01:34 UTC). v2 change: beat-5 caption 'Strangers, sitting in a circle' -> 'Friends, sitting in a circle'. Schedule: Instagram Content Schedule row 251 (primary_key 8f3a1c74); TikTok Content Schedule row 3 (primary_key b7d24e19); Published Content Index rows 15 + 16. CACAO IS NOT ON SCREEN - 33/33 source clips scored MISMATCH (0.95-1.0); cacao lives in the caption only. The file actually posted is the 8.4 MB dc10mb-ln re-encode (Discord 10 MB cap, guild premium_tier 0); master is 28.5 MB, sha256 3370b57d. Audio PASS -16.11 LUFS / TP -7.85. lineage source_path = event-media/IMG_xxxx.MOV (MAP convention); all 6 source sha256s re-matched against the MAP archive sidecar jammie_and_thedreamers_20261215.zip.archive.json and every raw clip resolves live in S3 (corrected 2026-12-21 - an earlier revision of this note wrongly said unverified)."
+  },
+  {
+   "generated_id": "jamie-campfire-agroverse-v3",
+   "title": "Jamie and the Dreamers - Campfire (Desert Gathering)",
+   "entity_type": "generated",
+   "version": "v3",
+   "date": "2026-12-21",
+   "manifest": "generated_video_manifests/jamie-campfire-agroverse-v3.json",
+   "yt_id": null,
+   "url": null,
+   "privacy": "public",
+   "marked_generated": true,
+   "duration_seconds": 23.022,
+   "resolution": "1080x1920",
+   "frames": 690,
+   "sha256": "a3a53c12d18ea8e42f1415cd20e960754ba7135c4bc48b0f796ec5b3fde8fb1c",
+   "frame_capture": "frame_captures/jamie-campfire-agroverse-v3-frame0.jpg",
+   "published_artifact_sha256": "14af8279c6a1a42ef8063932d6f039e3184d1d080fda88344d4f768c1ec15609",
+   "beats_total": 6,
+   "beats_verified": 4,
+   "beats_unknown": 2,
+   "clearance_required": false,
+   "music": "Jody's own live acoustic song (diegetic, performed on camera)",
+   "notes": "Campfire reel from the Dec 15 2026 Desert Gathering. Delivered to Discord #jamie-and-the-dreamers 2026-12-21 (msg 1584665725291855953); not yet on Instagram/TikTok. 4 beats fire-MATCH, 2 beats firelight-only (captions say 'firelight'/no fire). Guitarist credited as JODY by governor-supplied fact. No cacao on screen. v1 was refused by the render gate for a faceless frame 0."
   }
  ]
 }
