@@ -73,6 +73,32 @@
    "clearance_required": false,
    "music": "none - diegetic clip audio only",
    "notes": "Governor-published to Instagram 2026-12-14. Caption credits: ButterflyElissa Jean (organizer), Bridget Finnegan (sound bath), Ranette Sorenson (fire master). S3: s3://media.agroverse.shop/generated/boondockers-bash-2026-vibe-agroverse-v1-{master.mp4,share.mp4,poster.jpg}. KNOWN DEFECT as published: beat-1 title lockup overflows both frame edges (fontsize=64 draws 1228px on a 1080px frame; leading B and 'vibe' clipped). Root cause and fix in truesight_autopilot PR #807; v2 will carry the correction. No music bed - audio seams at 03/06/13/21/40s (v2 scope)."
+  },
+  {
+   "generated_id": "jamie-sound-healing-agroverse-v2",
+   "title": "Jamie and the Dreamers - Sound Healing (Desert Gathering)",
+   "entity_type": "generated",
+   "version": "v2",
+   "date": "2026-12-21",
+   "manifest": "generated_video_manifests/jamie-sound-healing-agroverse-v2.json",
+   "yt_id": null,
+   "url": null,
+   "privacy": "public",
+   "marked_generated": true,
+   "youtube_status": "not_uploaded",
+   "duration_seconds": 24.033,
+   "resolution": "1080x1920",
+   "frames": 721,
+   "sha256": "3370b57d99cad38e82afa24015d88276c682dfd883e54176592e9e562d0d95dd",
+   "frame_capture": "frame_captures/jamie-sound-healing-agroverse-v2-frame0.jpg",
+   "instagram_url": "https://www.instagram.com/reel/DhL1UbLBwAV/",
+   "tiktok_url": "https://www.tiktok.com/@thecacaofanatic/video/7721564576071945485",
+   "beats_total": 6,
+   "beats_verified": 6,
+   "beats_unknown": 0,
+   "clearance_required": false,
+   "music": "none - natural/diegetic audio only, no voiceover",
+   "notes": "Governor-published 2026-12-21 to Instagram (garyjob) and cross-posted to TikTok (@thecacaofanatic, created 2026-12-21 01:34 UTC). v2 change: beat-5 caption 'Strangers, sitting in a circle' -> 'Friends, sitting in a circle'. Schedule: Instagram Content Schedule row 251 (primary_key 8f3a1c74); TikTok Content Schedule row 3 (primary_key b7d24e19); Published Content Index rows 15 + 16. CACAO IS NOT ON SCREEN - 33/33 source clips scored MISMATCH (0.95-1.0); cacao lives in the caption only. The file actually posted is the 8.4 MB dc10mb-ln re-encode (Discord 10 MB cap, guild premium_tier 0); master is 28.5 MB, sha256 3370b57d. Audio PASS -16.11 LUFS / TP -7.85. lineage source_path UNVERIFIED as an archive path - raw clips not yet in the MAP inbox."
   }
  ]
 }

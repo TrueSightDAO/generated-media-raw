@@ -1,0 +1,96 @@
+{
+  "entity_type": "generated",
+  "generated_id": "jamie-sound-healing-agroverse-v2",
+  "title": "Jamie and the Dreamers - Sound Healing (Desert Gathering)",
+  "version": "v2",
+  "variant": "agroverse",
+  "date": "2026-12-21",
+  "rung": "master",
+  "is_raw_footage": false,
+  "artifact": {
+    "filename": "jamie-sound-healing-agroverse-v2-master.mp4",
+    "sha256": "3370b57d99cad38e82afa24015d88276c682dfd883e54176592e9e562d0d95dd",
+    "duration_seconds": 24.033,
+    "frames": 721,
+    "resolution": "1080x1920",
+    "codec": "h264/aac",
+    "release_url": "https://github.com/TrueSightDAO/generated-media-raw/releases/download/jamie-sound-healing-agroverse-v2-20261221/jamie-sound-healing-agroverse-v2-master.mp4"
+  },
+  "published_artifact": {
+    "filename": "jamie-sound-healing-v2-dc10mb-ln.mp4",
+    "sha256": "f93894334fee28d8fb3f87962bf984bf0f799b87f5b588b9913fae01b34e76ea",
+    "size_bytes": 8427513,
+    "note": "This re-encode, NOT the master, is what was actually posted. Re-encoded from the master to fit Discord's 10 MB upload cap (the guild is premium_tier 0); loudness-normalised to -16.11 LUFS / TP -7.85. Master is 28.5 MB."
+  },
+  "frame_capture": {
+    "path": "frame_captures/jamie-sound-healing-agroverse-v2-frame0.jpg",
+    "sha256": "ede3ef2d6023599c60f90ec8f67641bc450ee0745a665e5730ad7cc416196b10",
+    "repo": "TrueSightDAO/generated-media-raw",
+    "url": "https://github.com/TrueSightDAO/generated-media-raw/blob/main/frame_captures/jamie-sound-healing-agroverse-v2-frame0.jpg"
+  },
+  "lineage": [
+    {
+      "beat": 1,
+      "label": "hook_face",
+      "source_path": "jammie_and_thedreamers_20261215.zip :: clips/IMG_4988.MOV",
+      "source_sha256": "6e58575c672eb12c73787c5511319796f3e9c1521328134c2b822718f6b8d8e6",
+      "in_point": 0.5,
+      "out_point": 3.5,
+      "confidence": "verified"
+    },
+    {
+      "beat": 2,
+      "label": "bowls_set",
+      "source_path": "jammie_and_thedreamers_20261215.zip :: clips/IMG_4987.MOV",
+      "source_sha256": "924d43854b84d45d70e45f7de6086e1854874d29b6f15000015dba1811e41d35",
+      "in_point": 3.0,
+      "out_point": 5.5,
+      "confidence": "verified"
+    },
+    {
+      "beat": 3,
+      "label": "playing_bowls",
+      "source_path": "jammie_and_thedreamers_20261215.zip :: clips/IMG_4991.MOV",
+      "source_sha256": "678f68e403e57d844adf25fa2690c1d29735487d0db34dbcc4abdd16e29ddfda",
+      "in_point": 8.0,
+      "out_point": 13.5,
+      "confidence": "verified"
+    },
+    {
+      "beat": 4,
+      "label": "receiving",
+      "source_path": "jammie_and_thedreamers_20261215.zip :: clips/IMG_4993.MOV",
+      "source_sha256": "eaea72d625ff34799463624dd0812d6680f419c491af2746715e2b1949282625",
+      "in_point": 14.0,
+      "out_point": 19.5,
+      "confidence": "verified"
+    },
+    {
+      "beat": 5,
+      "label": "circle_wide",
+      "source_path": "jammie_and_thedreamers_20261215.zip :: clips/IMG_4991.MOV",
+      "source_sha256": "678f68e403e57d844adf25fa2690c1d29735487d0db34dbcc4abdd16e29ddfda",
+      "in_point": 14.0,
+      "out_point": 17.5,
+      "confidence": "verified"
+    },
+    {
+      "beat": 6,
+      "label": "smudge_close",
+      "source_path": "jammie_and_thedreamers_20261215.zip :: clips/IMG_5001.MOV",
+      "source_sha256": "47a5118ef4b0edb06292c547905811e7117e72aec2a8ef384646815457b1fd97",
+      "in_point": 32.0,
+      "out_point": 36.0,
+      "confidence": "verified"
+    }
+  ],
+  "qc": {
+    "beats_verified": 6,
+    "beats_total": 6,
+    "source_hash_coverage": "6/6",
+    "audio": "PASS -16.11 LUFS / TP -7.85 / no silence gaps (reel_audio_qa on the published dc10mb-ln file)",
+    "caption_check": "beat-5 caption verified burned in as 'Friends, sitting in a circle' by vision (gemini_visual_qa MATCH, confidence 1.0) on the published file"
+  },
+  "music": "none - natural/diegetic audio only, no voiceover",
+  "notes": "Published by the governor 2026-12-21 to Instagram https://www.instagram.com/reel/DhL1UbLBwAV/ (account garyjob) and cross-posted to TikTok https://www.tiktok.com/@thecacaofanatic/video/7721564576071945485 (created 2026-12-21 01:34 UTC). Schedule: Instagram Content Schedule row 251 (primary_key 8f3a1c74); TikTok Content Schedule row 3 (primary_key b7d24e19); Published Content Index rows 15 (Instagram) and 16 (TikTok). v2 change per Gary: beat-5 caption 'Strangers, sitting in a circle' -> 'Friends, sitting in a circle'. CACAO IS NOT ON SCREEN: a frame-by-frame vision sweep of all 33 source clips in the zip scored 33/33 MISMATCH at 0.95-1.0 confidence for any cup, packaging, beans or pour - this is an honest gathering film and the cacao claim lives in the caption/CTA only. Beat in-points were verified frame-by-frame before encode (MEDIA_ARCHIVE_PIPELINE.md Step 6); rejected candidates NOT cut: IMG_4993@4.0 (cropped selfie face, wash-out), IMG_4993@18.0 (severe lens flare), IMG_5001@24.0 (backlight, cropped subjects), IMG_4999@26.0 (third-party BUC-EES logo baked in - that clip dropped from the cut entirely). Known residual: IMG_4993@14.0 carries small incidental clothing text 'ATHLETIC WORKS', accepted as non-sponsor. LINEAGE PROVENANCE CAVEAT: source_path is recorded as it appears in the reel_factory cut.json (archive_path); the raw clips have NOT yet been ingested into the MAP inbox (searched media_archive_inbox/farm-media/event-media on 2026-12-21 - IMG_4986..5001 absent), so the canonical archive folder path is UNVERIFIED. Source sha256s were computed on disk at /media/work/jamie_sh/clips/ on 2026-12-21. Next agent: ingest the zip into the MAP inbox and re-point source_path. PUBLISHED ARTIFACT CAVEAT: the file actually posted is the 8.4 MB dc10mb-ln re-encode, not the 28.5 MB master - see published_artifact."
+}
