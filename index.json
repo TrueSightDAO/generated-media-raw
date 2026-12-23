@@ -117,12 +117,13 @@
    "sha256": "a3a53c12d18ea8e42f1415cd20e960754ba7135c4bc48b0f796ec5b3fde8fb1c",
    "frame_capture": "frame_captures/jamie-campfire-agroverse-v3-frame0.jpg",
    "published_artifact_sha256": "14af8279c6a1a42ef8063932d6f039e3184d1d080fda88344d4f768c1ec15609",
+   "instagram_url": "https://www.instagram.com/reel/DhTTRU_MfsO/",
    "beats_total": 6,
    "beats_verified": 4,
    "beats_unknown": 2,
    "clearance_required": false,
    "music": "Jody's own live acoustic song (diegetic, performed on camera)",
-   "notes": "Campfire reel from the Dec 15 2026 Desert Gathering. Delivered to Discord #jamie-and-the-dreamers 2026-12-21 (msg 1584665725291855953); not yet on Instagram/TikTok. 4 beats fire-MATCH, 2 beats firelight-only (captions say 'firelight'/no fire). Guitarist credited as JODY by governor-supplied fact. No cacao on screen. v1 was refused by the render gate for a faceless frame 0."
+   "notes": "Campfire reel from the Dec 15 2026 Desert Gathering. Delivered to Discord #jamie-and-the-dreamers 2026-12-21 (msg 1584665725291855953). GOVERNOR-PUBLISHED TO INSTAGRAM 2026-12-23 (garyjob) at https://www.instagram.com/reel/DhTTRU_MfsO/ - an UNPLANNED slot, two days after delivery; recorded in Instagram Content Schedule row 252 (primary_key c3f9d1a7) and Published Content Index row 17. 4 of 6 beats fire-MATCH; the 2 firelight-only beats are captioned 'firelight' / 'in the dark', never 'flames'. Guitarist credited as JODY by governor-supplied fact. No cacao on screen (0 of 33 source clips). v1 was refused by the render gate for a faceless frame 0. LOCATION UNRESOLVED: cut notes record GPS 33.6397,-114.3062 (Blythe CA) while the Discord delivery caption said Desert Hot Springs - flagged, not silently resolved."
   }
  ]
 }
