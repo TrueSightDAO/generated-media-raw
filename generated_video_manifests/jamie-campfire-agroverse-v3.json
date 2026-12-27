@@ -23,10 +23,11 @@
   "duration_seconds": 23.211,
   "frames": 691,
   "resolution": "1080x1920",
-  "note": "This re-encode, NOT the master, is what was actually posted. Re-encoded from the master to fit Discord's 10 MB per-file cap (guild is premium_tier 0). Size-targeted (-b:v 3100k -maxrate 4200k) after a -crf 24 pass overshot to 14.25 MB mid-write and was killed. Four limiter iterations (ln -> ln2 -> ln3 -> ln4) were needed to bring true peak under the -1.5 dBTP gate: +0.41 -> -1.04 -> -1.41 -> -2.14 dBTP."
+  "note": "This re-encode, NOT the master, is what was actually posted. Re-encoded from the master to fit Discord's 10 MB per-file cap (guild is premium_tier 0). Size-targeted (-b:v 3100k -maxrate 4200k) after a -crf 24 pass overshot to 14.25 MB mid-write and was killed. Four limiter iterations (ln -> ln2 -> ln3 -> ln4) were needed to bring true peak under the -1.5 dBTP gate: +0.41 -> -1.04 -> -1.41 -> -2.14 dBTP. ARCHIVED 2026-12-27: uploaded to the release jamie-campfire-agroverse-v3-20261221 as jamie-campfire-agroverse-v3-dc10mb-ln4-published.mp4 and round-trip verified (anonymous download, 8,966,866 B, sha256 matches). Until then this file existed only on the autopilot disk.",
+  "release_url": "https://github.com/TrueSightDAO/generated-media-raw/releases/download/jamie-campfire-agroverse-v3-20261221/jamie-campfire-agroverse-v3-dc10mb-ln4-published.mp4"
  },
- "frame_capture": {
  "instagram_url": "https://www.instagram.com/reel/DhTTRU_MfsO/",
+ "frame_capture": {
   "path": "frame_captures/jamie-campfire-agroverse-v3-frame0.jpg",
   "sha256": "65e9fddd291c9117aa8d61bda4ccdeff377d3c171033527608085991d171a7bb",
   "repo": "TrueSightDAO/generated-media-raw",
